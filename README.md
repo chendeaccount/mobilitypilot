@@ -1,6 +1,6 @@
 # MobilityPilot
 
-**Multi-Agent Collaborative Dispatch for Urban Mobility** — a single-file, browser-based
+**Multi-Agent Collaborative Dispatch for Urban Mobility** — browser-based
 simulation and decision-visualisation dashboard for the AMI'27 paper track.
 
 100 driver agents are dispatched in the 18 zones of central Zhengzhou. Every order passes
@@ -13,7 +13,7 @@ A4 Driver — and each dispatch is scored, matched and written back to strategy 
 - **English build:** [MobilityPilot_EN.html](MobilityPilot_EN.html)
 - **Chinese build:** [MobilityPilot.html](MobilityPilot.html)
 
-Both builds are single self-contained HTML files — no build step, no server required.
+Both builds are  self-contained HTML files — no build step, no server required.
 
 ## What the dashboard shows
 
